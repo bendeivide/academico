@@ -1,0 +1,313 @@
+\documentclass[tcc]{ufsj}
+%Opcoes: tcc, tcc-licenciatura, dissertacao, tese
+
+%%%%%%%%%%%%%%%%%%%%%%%%%
+% Informacoes do trabalho
+%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Alguma das opcoes se nao houver, comente com "%" no inicio da linha
+
+\curso{Ci\^encia de Dados}
+\autor{Maria Isabel Lopes Batista}
+\titulo{Um estudo sobre intelig\^encia artificial}
+\subtitulo{Aplica\c{c}\~oes Pr\'aticas no Contexto Acad\^emico}
+\orientador{Ben D\^eivide de O. Batista}
+\afiliacaoorientador{UFSJ} % Insira a apenas a sigla da instituicao
+\coorientador{José Alcig\'erio Batista} % Se não houver coorientador, use \coorientador{}
+\afiliacaocoorientador{UFSJ} % Insira a apenas a sigla da instituicao
+\areaConcentracao{Intelig\^encia Artificial}
+\departamento{Estat\'istica, F\'isica e Matem\'atica (DEFIM)}
+\local{Ouro Branco - MG}
+\data{2025}
+\datadeaprovacao{\today} % Caso não finalizado e aprovado o trabalho, comente esta linha
+
+% Membros da banca 
+%%%%%%%%%%%%%%%%%%
+%% Lembrando que o orientador e coorientador estao inclusos.
+\examum{Maria Helena Lopes Batista}
+\afiliacaoexamum{UFSJ}
+\examdois{} % Caso, nao exista use \examdois{}
+\afiliacaoexamdois{}
+\examtres{} % Caso exista, insira o nome!
+\afiliacaoexamtres{} %Caso exista, insira a sigla da afiliacao!
+
+% Texto de errata
+\textoerrata{%
+  Escreva o texto de errata aqui! Esse texto é criado usando o comando: 
+\begin{center}
+	\texttt{\char`\\textoerrata\{\char`\}}.
+\end{center}
+}
+
+% Texto de dedicatoria
+\textodedicatoria{%
+  Escreva o texto de dedicatória aqui! Esse texto é criado usando o comando: 
+  \begin{center}
+    \texttt{\char`\\textodedicatoria\{\char`\}}.
+\end{center}
+}
+
+% Texto de agradecimentos
+\textoagradecimentos{Escreva o texto de dedicatória aqui! Esse texto é criado usando o comando: 
+  \begin{center}
+	\texttt{\char`\\textoagradecimentos\{\char`\}}.
+  \end{center}
+}
+
+% Texto da Epigrafe
+\textoepigrafe[20cm]{ % Este valor representa o espaçamento vertical, o padrão eh 20cm
+Texto da epígrafe deve ser escrito usando  \texttt{\char`\\textoepigrafe\char`\[20cm\char`\]\char`\{\char`\}}. O valor \texttt{20cm} significa um espaçamento vertical de 20 centímetros do topo até o texto.
+}
+
+\textosimbolos{%
+  Escreva o texto de símbolos aqui! Esse texto é criado usando o comando: 
+  	\begin{center}
+  		\texttt{\char`\\textosimbolos\{\char`\}}.
+  	\end{center}
+  	Segue um modelo usando o ambiente \texttt{tabular}, isto é,
+  	\vspace{1cm}
+  	
+  	\begin{tabular}{p{2cm}p{7cm}}
+  		$\alpha$ & Letra grega alpha\\
+  		$\gamma$ & Letra grega gamma
+  	\end{tabular}
+}
+
+
+%%%%%%%%%%%
+% Glossario
+%%%%%%%%%%%
+
+\makeglossaries
+
+% Definir termos do glossário
+\newglossaryentry{latex}{
+	name={\LaTeX},
+	description={Sistema de preparação de documentos}
+}
+
+\newacronym{abnt}{ABNT}{Associação Brasileira de Normas Técnicas}
+
+\newacronym{ufsj}{UFSJ}{Universidade Federal de São João del-Rei}
+
+%%%%%%%%
+% Indice
+%%%%%%%%
+\makeindex
+
+\begin{document}
+  
+  % Elemento externo
+  \capa
+  
+  %%%%%%%%%%%%%%%%%%%%%%%%	
+  % Elementos pre-textuais
+  %%%%%%%%%%%%%%%%%%%%%%%%
+  
+  % Folha de rosto (Obrigatorio)
+  \folhaderosto
+  
+  % Ficha catalográfica - deve ser inserida manualmente ou via sistema - (Obrigatorio)
+  % \includepdf{ficha-catalografica.pdf}
+  
+  % Folha de errata (Opcional)
+  \folhaerrata
+  
+  % Folha de aprovacao
+  \folhadeaprovacao % Caso nao exista, comente esta linha!
+  
+  % Dedicatoria (Opcional)
+  \folhadedicatoria
+  
+  % Epigrafe (Opcional)
+  \folhaepigrafe % Caso nao exista, comente esta linha!
+  
+  % Agradecimentos (Opcional)
+  \folhaagradecimento % Caso nao exista, comente esta linha!
+
+  % Resumo em portugues
+  \resumopt{%
+  	Este trabalho apresenta um estudo sobre inteligência artificial e suas aplicações práticas no contexto acadêmico. Foram analisadas diversas técnicas e metodologias, com foco especial em machine learning e deep learning. Os resultados demonstram o potencial transformador dessas tecnologias na educação superior.
+  }{Inteligência Artificial; Machine Learning; Educação; Tecnologia}
+  % Resumo em ingles
+  \resumoen{%
+  	This work presents a study on artificial intelligence and its practical applications in the academic context. Various techniques and methodologies were analyzed, with special focus on machine learning and deep learning. The results demonstrate the transformative potential of these technologies in higher education.
+  }{Artificial Intelligence; Machine Learning; Education; Technology}	
+  
+  % Lista de ilustracoes (Opcional)
+  \listoffigures
+  \newpage % nova pagina
+  
+  % Lista de tabelas (Opcional)
+  \listoftables
+  \newpage % nova pagina
+  
+  % Lista de quadros (Opcional)
+  \listadequadros
+  \newpage % nova pagina
+  
+  % Lista de abreviaturas e símbolos (Opcional)
+  \imprimirlistadesiglas
+  \newpage % nova pagina
+  
+  % Lista de simbolos (Opcional)
+  \folhasimbolos
+  \newpage % nova pagina
+  
+    
+  % Sumário
+  \tableofcontents
+  \newpage
+  
+  %%%%%%%%%%%%%%%%%%%%
+  % Elementos textuais (Obrigatorio)
+  %%%%%%%%%%%%%%%%%%%%
+  \textual	
+  
+  \chapter{Introdução}
+  
+  Este é um exemplo de introdução seguindo as normas da UFSJ. O trabalho está estruturado de acordo com o manual de normalização.
+  
+  \section{Justificativa}
+  
+  A inteligência artificial tem se mostrado uma tecnologia disruptiva em diversos setores, incluindo a educação.
+  
+  \section{Objetivos}
+  
+  \subsection{Objetivo Geral}
+  
+  Estudar as aplicações de inteligência artificial no contexto acadêmico.
+  
+  \subsection{Objetivos Específicos}
+  
+  \begin{alineas}
+  	\item Identificar as principais técnicas de IA aplicáveis à educação;
+  	\item Analisar casos de uso bem-sucedidos;
+  	\item Propor um framework para implementação.
+  \end{alineas}
+  
+  
+  \chapter{Desenvolvimento}
+  
+  \section{Exemplo de Figura}
+  
+  \begin{figure}[!htp]
+  	\centering
+  	\caption{Logo da UFSJ.}
+  	\includegraphics[scale = 0.3]{dir_ufsj/logo-ufsj.png}\\
+  	\noindent Fonte: UFSJ
+  \end{figure}
+  
+  \section{Exemplo de Tabela}
+  
+  \begin{table}[!htb]
+  	%\centering
+  	\caption{Título da tabela.}
+  	\begin{tabular}{p{7cm}p{7cm}}
+  		\hline
+  		Linha 1 & Linhas 2\\
+  		\hline
+  	\end{tabular}
+  	\fonte{Elaboração própria.}
+  	\nota{Dados coletados em 2024.}
+  \end{table}
+  
+  \section{Exemplo de quadro}
+  
+  \begin{quadro}[!htb]
+  	%\centering
+  	\caption{Legenda do quadro.}
+  	\begin{tabular}{|p{7cm}| p{7cm}|}
+  		\hline
+  		Linha 1 & Linhas 2\\
+  		\hline
+  	\end{tabular}
+  	\fonte{Elaboração própria.}
+  	\nota{Dados coletados em 2024.}
+  \end{quadro}
+  
+  \section{Como citar uma referência}
+  
+  Podemos citar de diversas formas uma referência:
+  \begin{itemize}
+  	\item Citação ao longo do texto: ``Segundo \citeonline{Rbasico2022}
+  \end{itemize}
+  
+  
+  \section{Exemplo para glossário e lista de abreviatura e siglas}
+  
+  A \gls{abnt} estabelece normas para trabalhos acadêmicos. 
+  Este trabalho foi desenvolvido na \gls{ufsj} usando \gls{latex}.
+  
+  \section{Exemplo para criação do Índice}
+  
+  Texto sobre inteligência artificial\index{inteligência artificial} 
+  e machine learning\index{machine learning}. 
+  A \gls{abnt} estabelece normas\index{normas} para trabalhos acadêmicos.
+  
+  Estudo sobre deep learning\index{deep learning} 
+  e processamento de linguagem natural\index{processamento de linguagem natural}.
+  
+  \chapter{Conclusão}
+  
+   \lipsum[1] % Texto ficticio (Ao usar, comente-o ou apague-o!)
+  
+  
+  
+  %%%%%%%%%%%%%%%%%%%%%%%%
+  % Elementos pós-textuais
+  %%%%%%%%%%%%%%%%%%%%%%%%
+  
+  % Imprimindo as referencias bibliograficas
+  %\chapter*{Referências}
+  %\addcontentsline{toc}{chapter}{Referências}
+  \imprimirreferencias{referencias}
+  
+  
+  %%%%%%%%%%
+  %Glossario
+  %%%%%%%%%%
+  \imprimirglossario
+  
+  
+  %%%%%%%%%%%
+  % Apêndices
+  %%%%%%%%%%%
+  \appendix
+  
+  % Apêndice A
+  \apendice{Primeiro Apêndice}
+  
+  \lipsum[1] % Texto ficticio (Ao usar, comente-o ou apague-o!)
+  
+   
+  % Apêndice B  
+  \apendice{Segundo Apêndice}
+  
+  
+  \lipsum[1] % Texto ficticio (Ao usar, comente-o ou apague-o!)
+  
+  
+  % Apêndice C
+  \apendice{Terceiro Apêndice}
+  
+  \lipsum[1] % Texto ficticio (Ao usar, comente-o ou apague-o!)
+  
+  %%%%%%%%
+  % Anexos
+  %%%%%%%%
+  
+  \anexo{Primeiro anexo}
+  
+   \lipsum[1] % Texto ficticio (Ao usar, comente-o ou apague-o!)
+   
+  \anexo{Segundo anexo}
+   
+   \lipsum[1] % Texto ficticio (Ao usar, comente-o ou apague-o!)
+   
+  %%%%%%%
+  %Indice
+  %%%%%%%
+  \imprimirindiceremissivo	
+	
+	
+\end{document}
